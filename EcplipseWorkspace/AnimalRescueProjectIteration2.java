@@ -22,18 +22,7 @@ public class AnimalRescueProjectIteration2
 
 	{
 
-	File outputFile = new File("rescue_output.txt");
 
-	// constructs a reference to a file called rescue_output.txt
-	// call output file and set it to a new file called rescue_output.txt
-	// creates a new file called rescue_analysis.txt to write the analysis to
-
-	String absolutePath = outputFile.getAbsolutePath();
-	// gets us the absolute pathh of where the file is located
-	//on the coimputer and stores it in a string so we can reference it 
-	//and print it out to the console to tell the user where there file is located on the computer
-
-	
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
 
 	// creates a new rescxsue cenetr object with a name and max animals as 3
@@ -76,7 +65,7 @@ public class AnimalRescueProjectIteration2
 	// end of main code before starting the methods
 	
 	public static void displayProgramInformation()
-		{
+	{
 		System.out.println("**********************************************");
 		System.out.println("Aniumal Rescue Center Analysis - Iteration 02");
 		System.out.println("**********************************************");
@@ -87,11 +76,14 @@ public class AnimalRescueProjectIteration2
 	}
 	// end of the display program information method 
 
+	//starts the write rescue infromation to file method
+	//called in the main method after rescue has beeen created and animals have been added to the rescue
+
+
 // START THE READ FILE METHOD WILL BE IMPLMENTED LATER 
 
 // START THE WRITE FILE METHOD WILL BE IMPLMENTED LATER
 
-}
 
 // end of main 
 	
@@ -392,11 +384,46 @@ class Animal
 			// use a for loop to iterate through the array of animals in the rescue and display the name and daily food amount for each animal that is at or above the average daily food amount
 		}
 
+	public void writeAnimalsToFile(String fileName) throws FileNotFoundException
+	// creates method to write to a file 
+	//  called write animals to file 
+	// to work it needs a string called file name 
+	// that is the file we write too 
+
+	{
+
+	File outputFile = new File("rescue_output.txt");
+
+	// constructs a reference to a file called rescue_output.txt
+	// call output file and set it to a new file called rescue_output.txt
+	// creates a new file called rescue_analysis.txt to write the analysis to
+
+	String absolutePath = outputFile.getAbsolutePath();
+	// gets us the absolute pathh of where the file is located
+	//on the coimputer and stores it in a string so we can reference it 
+	//and print it out to the console to tell the user where there file is located on the computer
+
+	PrintWriter fileWriter = new PrintWriter(outputFile);
+
+	// creates a new print writer object called fileWriter that will write to the outputFile
+
+	displayAnimalAnalysis();
+
+	displayAnimalResults();
+
+	System.out.println("Results written to file: " + absolutePath);
+
+	fileWriter.close();
+	
+	}
+
 		
 
 		
 	}
 	// end of the rescue class 
+
+}
 	
 
 // end of the file 
