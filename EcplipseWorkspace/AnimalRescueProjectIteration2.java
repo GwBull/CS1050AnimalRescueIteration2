@@ -110,12 +110,11 @@ public class AnimalRescueProjectIteration2
 		// adds the new animal to the rescue object using the addAnimal method
 		// that adds it to the array in within the rescue object and updates the animal count
 
-	
 	}
 
-
-
-
+	
+	}
+	
 // START THE READ FILE METHOD WILL BE IMPLMENTED LATER 
 
 // START THE WRITE FILE METHOD WILL BE IMPLMENTED LATER
@@ -475,7 +474,7 @@ class Animal
 	}
 	// end of the rescue class 
 
-	}
+}
 	
 
 // end of the file 
