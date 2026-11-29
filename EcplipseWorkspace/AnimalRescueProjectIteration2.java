@@ -436,8 +436,6 @@ class Animal
 	}
 
 		
-
-		
 	}
 	// end of the rescue class 
 
