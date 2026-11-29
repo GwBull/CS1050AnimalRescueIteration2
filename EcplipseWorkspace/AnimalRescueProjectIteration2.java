@@ -22,6 +22,8 @@ public class AnimalRescueProjectIteration2
 
 	{
 
+	displayProgramInformation();
+
 
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
 
@@ -84,11 +86,11 @@ public class AnimalRescueProjectIteration2
 
 	{
 
-	file inputFile = new File(FileName);
+	File inputFile = new File(FileName);
 	// creates a new file object called input file that is the file we will read from to
 	// get the animal information and rescue information
 
-	Scanner  inputFile = new Scanner("rescue_input.txt");
+	Scanner  fileScanner = new Scanner(inputFile);
 	// creates a new scanner object called input file 
 	//that is the file we will read from to get the aninmal information and rescue information
 
@@ -110,11 +112,15 @@ public class AnimalRescueProjectIteration2
 		// adds the new animal to the rescue object using the addAnimal method
 		// that adds it to the array in within the rescue object and updates the animal count
 
+		fileScanner.close();
+		// closes the scanner to save the file to the computer
+
 	}
+}
 
 	
-	}
 	
+
 // START THE READ FILE METHOD WILL BE IMPLMENTED LATER 
 
 // START THE WRITE FILE METHOD WILL BE IMPLMENTED LATER
@@ -474,7 +480,8 @@ class Animal
 	}
 	// end of the rescue class 
 
-}
+	}
 	
+
 
 // end of the file 
