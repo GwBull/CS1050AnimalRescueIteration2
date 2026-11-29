@@ -212,7 +212,7 @@ class Animal
 		public String determineWeightCategory()
 		{
 			String weightcategory = "";
-			//creates the string weight catergory and sets it to an empty string
+			//creates the string weight catergory and sets it to an empty string this is needed so it has place ot bbe stored 
 			if (this.weight < 10)
 			{
 				weightcategory = "Small";
