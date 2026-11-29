@@ -22,9 +22,6 @@ public class AnimalRescueProjectIteration2
 
 	{
 
-	displayProgramInformation();
-
-
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
 
 	// creates a new rescxsue cenetr object with a name and max animals as 3
