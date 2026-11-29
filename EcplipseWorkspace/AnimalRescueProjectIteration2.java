@@ -183,7 +183,7 @@ class Animal
 			return weightcategory;
 		}
 
-		public void displayAnimalAnylasis()
+		public void displayAnimalAnalysis()
 		{
 			System.out.println("Animal Name: " + this.name);
 			// displays the name of the animal
@@ -299,7 +299,7 @@ class Animal
 		 * displays the recues infromation 
 		 **/
 
-		public void displayRescueAnalysis()
+		public void displayAnimalResults()
 		{
 			System.out.println("Rescue Name: " + this.rescueName);
 			// displays the name of the rescue
@@ -315,7 +315,16 @@ class Animal
 			this.displayAnimalsAtOrAboveAverageDailyFood(this.calculateAverageDailyFood());
 			// lists th animals at or above the average daily food amount 
 			// to get this we need the cal avg food method to be passed through to figure out the average to then comapre the average  
+
+			for (int i = 0; i < animalCount; i++)
+			{
 			
+			animals[i].displayAnimalAnalysis();
+			// uses a for loop to iterate through the array of animals in the rescue and display
+			// this goes through the array with a length of current animal count 
+
+			}
+
 		}
 		//end of the daily rescue method 
 		//start the calculate total weekly food method
