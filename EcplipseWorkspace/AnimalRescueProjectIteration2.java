@@ -82,10 +82,25 @@ public class AnimalRescueProjectIteration2
 
 	{
 
+	file inputFile = new File(FileName);
+	// creates a new file object called input file that is the file we will read from to
+	// get the animal information and rescue information
+
 	Scanner  inputFile = new Scanner("rescue_input.txt");
 	// creates a new scanner object called input file 
 	//that is the file we will read from to get the aninmal information and rescue information
 
+	while (inputFile.hasNext()){
+	// Process each line of the input file
+		String name = inputFile.next();
+		// gets the name from the file and stores it in a string called name
+		String species = inputFile.next();
+		// gets the species from the file and stores it in a string called species
+		double weight = inputFile.nextDouble();
+		// gets the weight from the file and stores it in a double called weight
+		double dailyFoodAmount = inputFile.nextDouble();
+
+	
 	}
 
 
