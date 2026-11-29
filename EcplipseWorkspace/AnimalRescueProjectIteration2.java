@@ -419,6 +419,8 @@ class Animal
 	// call the method to display all the animals 
 	//  thi smethod has everything we need to display the animals and the analysis to the file in the correct format
 	// so all we have too do is call the method and it will write the results to the file
+	// we dont have to pass through this metho dbbecasue it in the same class 
+
 
 	System.out.println("results have successfully been written to the file");
 	
@@ -428,6 +430,8 @@ class Animal
 	//diplsays the path of where the file will be located on the computer so the user can find it
 
 	fileWriter.close();
+	// close the file writer to save the file to the computer  
+	// this is important to ensure that the file is properly saved and no errors occur
 
 	}
 
