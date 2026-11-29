@@ -91,25 +91,25 @@ class Animal
 // create the animal class which make an animal data type 
 	{
 	
-		private String Name;
+		private String name;
 		
-		private String Species;
+		private String species;
 		
-		private double Weight;
+		private double weight;
 
 		private double dailyFoodAmount;
 		
 		//create all the attributes of a an animal, they have a name a species a weight and a daily food amount
 		
-		public  Animal(String name, String species, double weight, Double dailyFoodAmount)
+		public  Animal(String name, String species, double weight, double dailyFoodAmount)
 		
 		{
 		
-			this.Name = name;
+			this.name = name;
 			
-			this.Species = species;
+			this.species = species;
 			
-			this.Weight = weight;
+			this.weight = weight;
 			
 			this.dailyFoodAmount = dailyFoodAmount;
 			
@@ -127,19 +127,19 @@ class Animal
 		
 		public String getName(){
 			
-			return this.Name;
+			return this.name;
 		}
 		// end of the get name method 
 		
 		public double getWeight(){
 			
-			return this.Weight;
+			return this.weight;
 		}
 		// end of the get Weight method 
 		
 		public String getSpecies(){
 			
-			return this.Species;
+			return this.species;
 		}
 		// end of the get Species method 
 		
@@ -163,15 +163,15 @@ class Animal
 		{
 			String weightcategory = "";
 			//creates the string weight catergory and sets it to an empty string
-			if (this.Weight < 10)
+			if (this.weight < 10)
 			{
 				weightcategory = "Small";
 			}
-			else if (this.Weight >= 10 && this.Weight < 50)
+			else if (this.weight >= 10 && this.weight < 50)
 			{
 				weightcategory = "Medium";
 			}
-			else if (this.Weight >= 50 && this.Weight < 100)
+			else if (this.weight >= 50 && this.weight < 100)
 			{
 				weightcategory = "Large";
 			}
@@ -185,11 +185,11 @@ class Animal
 
 		public void displayAnimalAnylasis()
 		{
-			System.out.println("Animal Name: " + this.Name);
+			System.out.println("Animal Name: " + this.name);
 			// displays the name of the animal
-			System.out.println("Species: " + this.Species);
+			System.out.println("Species: " + this.species);
 			// displays the species of the animal
-			System.out.println("Weight: " + this.Weight);
+			System.out.println("Weight: " + this.weight);
 			// displays the weight of the animal
 			System.out.println("Daily Food Amount: " + this.dailyFoodAmount);
 			// displays the daily food amount of the animal
