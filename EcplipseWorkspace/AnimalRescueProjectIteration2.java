@@ -305,6 +305,11 @@ class Animal
 
 		public void displayAnimalResults()
 		{
+
+			System.out.println("**********************************************");
+			System.out.println("Animal Rescue Center Analysis "+ this.rescueName);
+			System.out.println("**********************************************");
+
 			System.out.println("Rescue Name: " + this.rescueName);
 			// displays the name of the rescue
 			System.out.println("total number of animals: " + this.animalCount);
@@ -334,6 +339,8 @@ class Animal
 			// when porinting of the rewcue name and title is first  then loops through this  
 			//for each individual animal 
 			// so after that we list each animal 
+
+			System.out.println("---------------------------------------------");
 
 			}
 
@@ -407,14 +414,16 @@ class Animal
 
 	// creates a new print writer object called fileWriter that will write to the outputFile
 
-	displayAnimalAnalysis();
-
 	displayAnimalResults();
+
+	// call the method to displayy all the animals 
 
 	System.out.println("Results written to file: " + absolutePath);
 
+	//diplsays the path of where the file will be located on the computer so the user can find it
+
 	fileWriter.close();
-	
+
 	}
 
 		
