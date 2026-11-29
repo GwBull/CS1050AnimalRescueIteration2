@@ -23,10 +23,15 @@ public class AnimalRescueProjectIteration2
 	{
 
 	File outputFile = new File("rescue_output.txt");
-	
+
 	// constructs a reference to a file called rescue_output.txt
 	// call output file and set it to a new file called rescue_output.txt
 	// creates a new file called rescue_analysis.txt to write the analysis to
+
+	String absolutePath = outputFile.getAbsolutePath();
+	// gets us the absolute pathh of where the file is located
+	//on the coimputer and stores it in a string so we can reference it 
+	//and print it out to the console to tell the user where there file is located on the computer
 
 	
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
