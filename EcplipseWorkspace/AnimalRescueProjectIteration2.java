@@ -209,11 +209,11 @@ class Animal
 	
 	{
 	
-		private String RescueName;
+		private String rescueName;
 		// create the attribute oof a rescue which is the name of the rescue
-		private int AnimalCount;
+		private int animalCount;
 		// create the attribute of a rescue which is the current amount of animals in the rescue
-		private Animal[] Animals;
+		private Animal[] animals;
 		// create the attribute of a rescue which is an array of animals in the rescue
 
 		/*
@@ -237,11 +237,11 @@ class Animal
 
 		{
 		
-			this.RescueName = RescueName;
+			this.rescueName = RescueName;
 			
-			this.AnimalCount = 0;
+			this.animalCount = 0;
 			// starts the animal count at 0 because there are no animals in the rescue yet
-			this.Animals = new Animal[MaxAnimals];
+			this.animals = new Animal[MaxAnimals];
 			// creates an array that stores animals wiht the lenght set to the animal amount
 
 		}
@@ -250,19 +250,19 @@ class Animal
 
 		public String getRescueName(){
 			
-			return this.RescueName;
+			return this.rescueName;
 		}
 		// create get rescue name method to return the name of the rescue
 
 		public int getAnimalCount(){
 			
-			return this.AnimalCount;
+			return this.animalCount;
 		}
 		// create get animal count method to return the current amount of animals in the rescue
 
 		public Animal[] getAnimals(){
 			
-			return this.Animals;
+			return this.animals;
 		}
 		// create get animals method to return the array of animals in the rescue
 
@@ -270,20 +270,20 @@ class Animal
 
 		{
 
-    	if (AnimalCount < Animals.length)
+    	if (animalCount < animals.length)
 
    	 	{
 		
-		Animals [AnimalCount] = animal;
+		animals [animalCount] = animal;
 		// adds the animal to the array at the current animal count position
 		// learned in M05 L12
 		// this is how we add an animal to the array at the current animal count position
 		// so for example if we do .addanimal(luna) and the animal count is 0 then it will add luna to the array at position 0
 		//  it will check first if there is spacee then add them 
-		AnimalCount++;
+		animalCount++;
 		// add one to the animal count because we are adding an animal to the rescue
         System.out.println("Success! Animal added to the rescue");
-        System.out.println("Updated animal count: " + AnimalCount);
+        System.out.println("Updated animal count: " + animalCount);
     	}
 
    		 else
@@ -307,9 +307,9 @@ class Animal
 
 		public void displayRescueAnalysis()
 		{
-			System.out.println("Rescue Name: " + this.RescueName);
+			System.out.println("Rescue Name: " + this.rescueName);
 			// displays the name of the rescue
-			System.out.println("total number of animals: " + this.AnimalCount);
+			System.out.println("total number of animals: " + this.animalCount);
 			// displays the current amount of animals in the rescue
 			System.out.println("Average Daily Food Amount: " + this.calculateAverageDailyFood());
 			// displays the average daily food amount for all animals in the rescue
@@ -329,9 +329,9 @@ class Animal
 		{
 			double totalWeeklyFood = 0.0;
 			// creates a variable to hold the total weekly food amount for all animals in the rescue
-			for (int i = 0; i < AnimalCount; i++)
+			for (int i = 0; i < animalCount; i++)
 			{
-				totalWeeklyFood = totalWeeklyFood + Animals[i].calculateWeeklyFood();
+				totalWeeklyFood = totalWeeklyFood + animals[i].calculateWeeklyFood();
 			}
 			// use a for loop to iterate through the array of animals in the rescue and add the weekly food amount for each animal to the total weekly food amount
 			// use the array of animasl and the .calculateWeeklyFood() method to get the weekly food amount for each animal in the array
@@ -343,13 +343,13 @@ class Animal
 		{
 			double totalDailyFood = 0.0;
 			// creates a variable to hold the total daily food amount for all animals in the rescue
-			for (int i = 0; i < AnimalCount; i++)
+			for (int i = 0; i < animalCount; i++)
 			{
-				totalDailyFood = totalDailyFood + Animals[i].getDailyFoodAmount();
+				totalDailyFood = totalDailyFood + animals[i].getDailyFoodAmount();
 			}
 			// use a for loop to iterate through the array of animals in the rescue and add the daily food amount for each animal to the total daily food amount
 			// get daily food amoutn is a method in the animal class that retrun tehr daily food amount for each animal in the array
-			double averageDailyFood = totalDailyFood / AnimalCount;
+			double averageDailyFood = totalDailyFood / animalCount;
 			// calculate the average daily food amount for all animals in the rescue by dividing the total daily food amount by the current amount of animals in the rescue
 			return averageDailyFood;
 			//return the average daily food amount for all animals in the rescue
@@ -358,11 +358,11 @@ class Animal
 		public void displayAnimalsAtOrAboveAverageDailyFood(double averageDailyFood)
 		{
 			// get the average daily food amount for all animals in the rescue
-			for (int i = 0; i < AnimalCount; i++)
+			for (int i = 0; i < animalCount; i++)
 			{
-				if (Animals[i].getDailyFoodAmount() >= averageDailyFood)
+				if (animals[i].getDailyFoodAmount() >= averageDailyFood)
 				{
-					System.out.println(Animals[i].getName() + " " + Animals[i].getDailyFoodAmount() + ": is at or above the daily food amount");
+					System.out.println(animals[i].getName() + " " + animals[i].getDailyFoodAmount() + ": is at or above the daily food amount");
 				}
 				// uses a for loop and then goes to the postion in the array and then uses a .get name to get the name of the animals
 			}
