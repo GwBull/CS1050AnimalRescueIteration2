@@ -26,38 +26,38 @@ public class AnimalRescueProjectIteration2
 
 	rescueSetUp("rescue2.txt", rescue1);	
 
-	// creates a new rescxsue cenetr object with a name and max animals as 3
-	// we dont need the animal count because it will be set to 0 in the constructor
-	// and we dont need the animal array because it will be created in the constructor with a length of 3
 
-	// creates a new rescue hardcoded to test. 
+	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
 
+	/*
 	Animal[] allAnimals = new Animal[4];
-    // create the animal array to store hard coded animals 
-	// its called all animal stores animals data type with a lenght of 4 
+     create the animal array to store hard coded animals 
+	its called all animal stores animals data type with a lenght of 4 
 
-    //allAnimals[0] = new Animal("Luna", "Dog", 20.0, 1.50);
-	// stores luna in animal array position 0 with the name, species, weight and daily food amount
-    //allAnimals[1] = new Animal("Pip", "Bird", 0.8, 0.10);
-    //	allAnimals[2] = new Animal("Rex", "Dog", 100.0, 3.00);
-    //allAnimals[3] = new Animal("Bella", "Cat", 8.0, 0.60);
+    allAnimals[0] = new Animal("Luna", "Dog", 20.0, 1.50);
+	 stores luna in animal array position 0 with the name, species, weight and daily food amount
+	allAnimals[1] = new Animal("Pip", "Bird", 0.8, 0.10);
+    allAnimals[2] = new Animal("Rex", "Dog", 100.0, 3.00);
+    allAnimals[3] = new Animal("Bella", "Cat", 8.0, 0.60);
 
 	rescue1.addAnimal(allAnimals[0]);
-	// adds luna to the array within the rescue object 
-	//  using the add animal method it check we have rooom then adds it to the array in the rescue
-	// that is hardcoded above
+	adds luna to the array within the rescue object 
+	using the add animal method it check we have rooom then adds it to the array in the rescue
+	that is hardcoded above
 	rescue1.addAnimal(allAnimals[1]);
-	// adds pip to the array within the rescue object
+	adds pip to the array within the rescue object
 	rescue1.addAnimal(allAnimals[2]);
-	// adds rex to the array within the rescue object
+	adds rex to the array within the rescue object
 	rescue1.addAnimal(allAnimals[3]);
-	//adds bela to the array wihtin the rescue object 
-	//theses are all fo testing purposes and will be replaced with the read file method later
-	// this says within rescue 1 add and animal using that method form all animals array position 0,1,2,3
+	adds bela to the array wihtin the rescue object 
+	theses are all fo testing purposes and will be replaced with the read file method later
+	this says within rescue 1 add and animal using that method form all animals array position 0,1,2,3
     
-	// adds all these animals into the array
+	adds all these animals into the array
 
-	// create and hardcode 4 animlas to test the class and the program
+	create and hardcode 4 animlas to test the class and the program
+	 */
+	
 
 	displayProgramInformation();
 	// call the display prgram method to display the program information
