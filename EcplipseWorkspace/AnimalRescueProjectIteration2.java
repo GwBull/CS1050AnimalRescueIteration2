@@ -18,11 +18,13 @@ public class AnimalRescueProjectIteration2
 {
 
 	// start of main 
-	public static void main(String[] args)
+	public static void main(String[] args) throws  FileNotFoundException
 
 	{
 
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
+
+	rescueSetUp("rescue2.txt", rescue1);	
 
 	// creates a new rescxsue cenetr object with a name and max animals as 3
 	// we dont need the animal count because it will be set to 0 in the constructor
@@ -34,11 +36,11 @@ public class AnimalRescueProjectIteration2
     // create the animal array to store hard coded animals 
 	// its called all animal stores animals data type with a lenght of 4 
 
-    allAnimals[0] = new Animal("Luna", "Dog", 20.0, 1.50);
+    //allAnimals[0] = new Animal("Luna", "Dog", 20.0, 1.50);
 	// stores luna in animal array position 0 with the name, species, weight and daily food amount
-    allAnimals[1] = new Animal("Pip", "Bird", 0.8, 0.10);
-    allAnimals[2] = new Animal("Rex", "Dog", 100.0, 3.00);
-    allAnimals[3] = new Animal("Bella", "Cat", 8.0, 0.60);
+    //allAnimals[1] = new Animal("Pip", "Bird", 0.8, 0.10);
+    //	allAnimals[2] = new Animal("Rex", "Dog", 100.0, 3.00);
+    //allAnimals[3] = new Animal("Bella", "Cat", 8.0, 0.60);
 
 	rescue1.addAnimal(allAnimals[0]);
 	// adds luna to the array within the rescue object 
@@ -91,28 +93,32 @@ public class AnimalRescueProjectIteration2
 	// creates a new scanner object called input file 
 	//that is the file we will read from to get the aninmal information and rescue information
 
-	while (inputFile.hasNext()){
+	while (fileScanner.hasNext()){
 	// Process each line of the input file
-		String name = inputFile.next();
+		String name = fileScanner.next();
 		// gets the name from the file and stores it in a string called name
-		String species = inputFile.next();
+		String species = fileScanner.next();
 		// gets the species from the file and stores it in a string called species
-		double weight = inputFile.nextDouble();
+		double weight = fileScanner.nextDouble();
 		// gets the weight from the file and stores it in a double called weight
-		double dailyFoodAmount = inputFile.nextDouble();
+		double dailyFoodAmount = fileScanner.nextDouble();
 		// gets the daily food amount from the file and stores it in a double called dailyFoodAmount
 
 		Animal newAnimal = new Animal(name, species, weight, dailyFoodAmount);
-		// creates a new animal object called newAnimal with the name, species, weight and
+		// creates a new animal object called newAnimal with the name, species, weight anddaily food amount
+		// this is jujst to temporaily store an animal object 
+		//then we will sue the add animal method to add it to the array within the rescue object
 
 		rescue.addAnimal(newAnimal);
 		// adds the new animal to the rescue object using the addAnimal method
 		// that adds it to the array in within the rescue object and updates the animal count
+	}
 
 		fileScanner.close();
 		// closes the scanner to save the file to the computer
+		// outisde the loop so it only closes after all the animals have been added to the rescue object
 
-	}
+	
 }
 
 	
@@ -477,7 +483,7 @@ class Animal
 	}
 	// end of the rescue class 
 
-	}
+}
 	
 
 
