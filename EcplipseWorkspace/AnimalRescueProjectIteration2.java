@@ -319,6 +319,8 @@ class Animal
 			// lists th animals at or above the average daily food amount 
 			// to get this we need the cal avg food method to be passed through to figure out the average to then comapre the average  
 
+			System.out.println("---------------------------------------------");
+
 			for (int i = 0; i < animalCount; i++)
 			{
 			
@@ -327,6 +329,7 @@ class Animal
 			// this goes through the array with a length of current animal count 
 			// when porinting of the rewcue name and title is first  then loops through this  
 			//for each individual animal 
+			// so after that we list each animal 
 
 			}
 
