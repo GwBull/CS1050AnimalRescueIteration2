@@ -118,6 +118,8 @@ public class AnimalRescueProjectIteration2
 		// closes the scanner to save the file to the computer
 		// outisde the loop so it only closes after all the animals have been added to the rescue object
 
+}
+
 	
 }
 
