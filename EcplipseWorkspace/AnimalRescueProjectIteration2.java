@@ -78,9 +78,15 @@ public class AnimalRescueProjectIteration2
 
 	//starts the get rescue infromation from a file method
 	
+	public static void rescueSetUp (String FileName, RescueCenter rescue) throws FileNotFoundException
+
+	{
+
 	Scanner  inputFile = new Scanner("rescue_input.txt");
 	// creates a new scanner object called input file 
 	//that is the file we will read from to get the aninmal information and rescue information
+
+	}
 
 
 
