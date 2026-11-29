@@ -67,7 +67,7 @@ public class AnimalRescueProjectIteration2
 	public static void displayProgramInformation()
 	{
 		System.out.println("**********************************************");
-		System.out.println("Aniumal Rescue Center Analysis - Iteration 02");
+		System.out.println("Animal Rescue Center Analysis - Iteration 02");
 		System.out.println("**********************************************");
 		System.out.println("Reads Animal information from a file");
 		System.out.println("Calculates average daily and total weekly food");
@@ -76,8 +76,13 @@ public class AnimalRescueProjectIteration2
 	}
 	// end of the display program information method 
 
-	//starts the write rescue infromation to file method
-	//called in the main method after rescue has beeen created and animals have been added to the rescue
+	//starts the get rescue infromation from a file method
+	
+	Scanner  inputFile = new Scanner("rescue_input.txt");
+	// creates a new scanner object called input file 
+	//that is the file we will read from to get the aninmal information and rescue information
+
+
 
 
 // START THE READ FILE METHOD WILL BE IMPLMENTED LATER 
