@@ -416,9 +416,14 @@ class Animal
 
 	displayAnimalResults();
 
-	// call the method to displayy all the animals 
+	// call the method to display all the animals 
+	//  thi smethod has everything we need to display the animals and the analysis to the file in the correct format
+	// so all we have too do is call the method and it will write the results to the file
 
-	System.out.println("Results written to file: " + absolutePath);
+	System.out.println("results have successfully been written to the file");
+	
+
+	System.out.println("Results written to HERE: " + absolutePath);
 
 	//diplsays the path of where the file will be located on the computer so the user can find it
 
