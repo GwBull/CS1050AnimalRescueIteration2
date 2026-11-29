@@ -260,12 +260,6 @@ class Animal
 		}
 		// create get animal count method to return the current amount of animals in the rescue
 
-		public Animal[] getAnimals(){
-			
-			return this.animals;
-		}
-		// create get animals method to return the array of animals in the rescue
-
 		public void addAnimal(Animal animal)
 
 		{
