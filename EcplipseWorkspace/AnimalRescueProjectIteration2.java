@@ -79,6 +79,8 @@ public class AnimalRescueProjectIteration2
 	//starts the get rescue infromation from a file method
 	
 	public static void rescueSetUp (String FileName, RescueCenter rescue) throws FileNotFoundException
+	// create a method too get rescue info from a file called rescue set up
+	// it needs a string called file name and a rescue object called rescue
 
 	{
 
@@ -99,6 +101,14 @@ public class AnimalRescueProjectIteration2
 		double weight = inputFile.nextDouble();
 		// gets the weight from the file and stores it in a double called weight
 		double dailyFoodAmount = inputFile.nextDouble();
+		// gets the daily food amount from the file and stores it in a double called dailyFoodAmount
+
+		Animal newAnimal = new Animal(name, species, weight, dailyFoodAmount);
+		// creates a new animal object called newAnimal with the name, species, weight and
+
+		rescue.addAnimal(newAnimal);
+		// adds the new animal to the rescue object using the addAnimal method
+		// that adds it to the array in within the rescue object and updates the animal count
 
 	
 	}
@@ -465,7 +475,7 @@ class Animal
 	}
 	// end of the rescue class 
 
-}
+	}
 	
 
 // end of the file 
