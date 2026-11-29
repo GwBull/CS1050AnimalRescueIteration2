@@ -305,6 +305,9 @@ class Animal
 			// displays the name of the rescue
 			System.out.println("total number of animals: " + this.animalCount);
 			// displays the current amount of animals in the rescue
+
+			System.out.println("the maximum number of animals that can be in the rescue is: " + this.animals.length);
+			// displays the maximum number of animals that can be in the rescue
 			System.out.println("Average Daily Food Amount: " + this.calculateAverageDailyFood());
 			// displays the average daily food amount for all animals in the rescue
 			//usingthe calculate average daily food method to get the average food amount
@@ -322,6 +325,8 @@ class Animal
 			animals[i].displayAnimalAnalysis();
 			// uses a for loop to iterate through the array of animals in the rescue and display
 			// this goes through the array with a length of current animal count 
+			// when porinting of the rewcue name and title is first  then loops through this  
+			//for each individual animal 
 
 			}
 
