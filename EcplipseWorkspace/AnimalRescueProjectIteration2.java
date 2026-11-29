@@ -19,7 +19,14 @@ public class AnimalRescueProjectIteration2
 
 	// start of main 
 	public static void main(String[] args)
+
 	{
+
+	File outputFile = new File("rescue_output.txt");
+	
+	// constructs a reference to a file called rescue_output.txt
+	// call output file and set it to a new file called rescue_output.txt
+	// creates a new file called rescue_analysis.txt to write the analysis to
 
 	
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
