@@ -79,13 +79,13 @@ public class AnimalRescueProjectIteration2
 
 	//starts the get rescue infromation from a file method
 	
-	public static void rescueSetUp (String FileName, RescueCenter rescue) throws FileNotFoundException
+	public static void rescueSetUp (String fileName, RescueCenter rescue) throws FileNotFoundException
 	// create a method too get rescue info from a file called rescue set up
 	// it needs a string called file name and a rescue object called rescue
 
 	{
 
-	File inputFile = new File(FileName);
+	File inputFile = new File(fileName);
 	// creates a new file object called input file that is the file we will read from to
 	// get the animal information and rescue information
 
