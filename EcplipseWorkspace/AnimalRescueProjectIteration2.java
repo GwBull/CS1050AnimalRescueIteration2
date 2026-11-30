@@ -34,7 +34,7 @@ public class AnimalRescueProjectIteration2
 			RescueCenter rescue = new RescueCenter("Happy Tails Rescue", 5);
 			System.out.println("\nReading file: " + fileName);
 			rescueSetUp(fileName, rescue);
-			rescue.writeAnimalsToFile();
+			runAnalysis(rescue);
 			System.out.println("\nEnding Analysis for: " + rescue.getRescueName());
 			System.out.println("\n");
 		} catch (FileNotFoundException exception)
@@ -51,7 +51,7 @@ public class AnimalRescueProjectIteration2
 			RescueCenter rescue = new RescueCenter("Second Chance Rescue", 3);
 			System.out.println("\nReading file: " + fileName);
 			rescueSetUp(fileName, rescue);
-			rescue.writeAnimalsToFile();
+			runAnalysis(rescue);
 			System.out.println("\n");
 		} catch (FileNotFoundException exception)
 		{
@@ -59,6 +59,24 @@ public class AnimalRescueProjectIteration2
 		}
 
 		System.out.println("\nEnd of program");
+	}
+
+	// ================= ANALYSIS =================
+	public static void runAnalysis(RescueCenter rescue) throws FileNotFoundException
+	{
+		rescue.displayAnimalResults();
+
+		System.out.println("\n========== " + rescue.getRescueName() + " Food Analysis ==========");
+		System.out.println("Total number of animals: " + rescue.getAnimalCount());
+		System.out.printf("Total weekly food required: %.2f cups%n", rescue.calculateTotalWeeklyFood());
+
+		double average = rescue.calculateAverageDailyFood();
+		System.out.printf("Average daily food amount: %.2f cups%n", average);
+		rescue.displayAnimalsAtOrAboveAverageDailyFood(average);
+		System.out.println("========================================");
+
+		String outputFileName = rescue.getRescueName().replace(" ", "") + ".txt";
+		rescue.writeAnimalsToFile(outputFileName);
 	}
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
@@ -94,7 +112,7 @@ public class AnimalRescueProjectIteration2
 	
 
 
-	}
+	
 	// end of main code before starting the methods
 	
 	public static void displayProgramInformation()
