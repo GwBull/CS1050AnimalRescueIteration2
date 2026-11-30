@@ -108,7 +108,7 @@ public class AnimalRescueProjectIteration2
 
 	{
 
-	File inputFile = new File(fileName);
+	File inputFile = "rescue2.txt";
 	// creates a new file object called input file that is the file we will read from to
 	// get the animal information and rescue information
 
@@ -130,7 +130,7 @@ public class AnimalRescueProjectIteration2
 		Animal newAnimal = new Animal(name, species, weight, dailyFoodAmount);
 		// creates a new animal object called newAnimal with the name, species, weight anddaily food amount
 		// this is jujst to temporaily store an animal object 
-		//then we will sue the add animal method to add it to the array within the rescue object
+		//then we will sue the .addanimal method to add it to the array within the rescue object
 
 		rescue.addAnimal(newAnimal);
 		// adds the new animal to the rescue object using the addAnimal method
@@ -158,6 +158,10 @@ public class AnimalRescueProjectIteration2
 	
 
 // start of animal class 
+//================= ANIMAL CLASS =================
+//After independently implementing and testing the Animal class,
+//add your completed Animal class below.
+
 
 class Animal
 
@@ -279,6 +283,9 @@ class Animal
 	// end of the animal class 
 	
 	//start of the rescue class
+	//================= RESCUE CENTER CLASS =================
+	//After independently implementing and testing each RescueCenter
+	s//method, add your completed RescueCenter class below.
 	class RescueCenter
 	
 	{
