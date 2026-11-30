@@ -382,6 +382,7 @@ class Animal
 		// adds the animal to the array at the current animal count position
 		// we get the data and then fromat it to an animal and then add it to the array 
 		// the count continues ot go up after erach animal soo othe slots will never be like overwritten
+		// if not updated spots would become null and data would be overwritten
 		// learned in M05 L12
 		// this is how we add an animal to the array at the current animal count position
 		// so for example if we do .addanimal(luna) and the animal count is 0 then it will add luna to the array at position 0
