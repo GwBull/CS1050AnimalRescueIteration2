@@ -556,6 +556,9 @@ class Animal
 			writer.println(animals[i].getName() + " is at or above the daily food amount");
 		}
 		//write ot the file animals in array postion using the .get name method to get the name of the animal and then write it to the file
+		//writer.println(animals[i].getName() this writes a line to the file 
+		//that says animal in postion i that start at 1 and increases
+		//get there name and then writes it to the file
 	}
 
 	//uses a fo rloop to write a at or abov eavg 
