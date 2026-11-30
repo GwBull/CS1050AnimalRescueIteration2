@@ -1,0 +1,5 @@
+George lion 35.0 1.75
+Jerry dog 9.8 0.50
+Richard bear 165.0 8.00
+Sarah bird 4.0 0.30
+Scott cat 75.0 5.00
