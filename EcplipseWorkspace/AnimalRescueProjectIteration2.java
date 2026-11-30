@@ -380,6 +380,8 @@ class Animal
 		
 		animals [animalCount] = animal;
 		// adds the animal to the array at the current animal count position
+		// we get the data and then fromat it to an animal and then add it to the array 
+		// the count continues ot go up after erach animal soo othe slots will never be like overwritten
 		// learned in M05 L12
 		// this is how we add an animal to the array at the current animal count position
 		// so for example if we do .addanimal(luna) and the animal count is 0 then it will add luna to the array at position 0
@@ -566,6 +568,7 @@ class Animal
 		writer.println("Animal Name: " + animals[i].getName());
 		// takes the animal name from the array and writes it to the file
 		//using the array position and the .get name method to get the name of the animal
+		// I = 0 and then gets added when looped to change position in the array 
 		writer.println("Species: " + animals[i].getSpecies());
 		// prints the specices 
 		writer.println("Weight: " + animals[i].getWeight());
