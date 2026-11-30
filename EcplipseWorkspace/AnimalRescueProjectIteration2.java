@@ -23,13 +23,23 @@ public class AnimalRescueProjectIteration2
 	{
 
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
-	// create a nmew resuce called secondchnace iwth a max animal count of 3
+	// create a nmew resuce called second chance with a max animal count of 3
 	displayProgramInformation();
 	// calls the method to display the program information
+	//USER STORY 1
 	rescueSetUp("rescue2.txt", rescue1);	
-
 	// call the setup method to read the animal info from rescue2.txt which is in this porject folder
 	// this will fill our rescue object animal array with animals 
+	// USER STORY 3
+	calculateWeeklyFood(rescue1);
+	// call the method to calculate the total weekly food for all animals in the rescue
+	// USER STORY 4
+	determineWeightCategory(rescue1);
+	// call the method to determine the weight category for each animal in the rescue
+	// USER STORY 5
+	displayAnimalAnalysis(rescue1);
+	// call the method to display the animal analysis for each animal in the rescue
+
 
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
@@ -488,7 +498,7 @@ class Animal
 	}
 	// end of the rescue class 
 
-}
+
 	
 
 
