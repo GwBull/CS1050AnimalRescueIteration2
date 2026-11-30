@@ -46,7 +46,8 @@ public class AnimalRescueProjectIteration2
 	rescue1.writeAnimalsToFile("file.txt");     
 	// STORY 10
 
-	//NEED USER STORYT 4 AND 5
+	//user story 4 and 5 are set to return becasue they ar eneeded by other methods
+	// so they dont print out to the console but return a value that can be used by other methods
 
 
 
@@ -391,6 +392,8 @@ class Animal
 			//usingthe calculate average daily food method to get the average food amount
 			// we us .this be we call the food method wihtin the class
 			// and .this means this specific instance of the class and we are calling the method within the class
+			System.out.println("Total Weekly Food Amount: " + this.calculateTotalWeeklyFood());
+			// displays the total weekly food amount for all animals in the rescue
 			System.out.println("Animals at or above average daily food amount:");
 			// displays the animals at or above average daily food amount
 			this.displayAnimalsAtOrAboveAverageDailyFood(this.calculateAverageDailyFood());
@@ -479,16 +482,38 @@ class Animal
 	//on the coimputer and stores it in a string so we can reference it 
 	//and print it out to the console to tell the user where there file is located on the computer
 
-	PrintWriter fileWriter = new PrintWriter(outputFile);
+	PrintWriter writer = new PrintWriter(outputFile);
 
 	// creates a new print writer object called fileWriter that will write to the outputFile
 
-	displayAnimalResults();
 
-	// call the method to display all the animals 
-	//  thi smethod has everything we need to display the animals and the analysis to the file in the correct format
-	// so all we have too do is call the method and it will write the results to the file
-	// we dont have to pass through this metho dbbecasue it in the same class 
+
+	writer.println("**********************************************");
+	writer.println("Animal Rescue Center Analysis "+ this.rescueName);
+	writer.println("**********************************************");
+
+	writer.println("Rescue Name: " + this.rescueName);
+	// displays the name of the rescue
+	writer.println("total number of animals: " + this.animalCount);
+	// displays the current amount of animals in the rescue
+
+	writer.println("the maximum number of animals that can be in the rescue is: " + this.animals.length);
+	// displays the maximum number of animals that can be in the rescue
+	writer.println("Average Daily Food Amount: " + this.calculateAverageDailyFood());
+	// displays the average daily food amount for all animals in the rescue
+	//usingthe calculate average daily food method to get the average food amount
+	// we us .this be we call the food method wihtin the class
+	// and .this means this specific instance of the class and we are calling the method within the class
+	writer.println("Total Weekly Food Amount: " + this.calculateTotalWeeklyFood());
+	// displays the total weekly food amount for all animals in the rescue
+	writer.println("Animals at or above average daily food amount:");
+	// displays the animals at or above average daily food amount
+	this.displayAnimalsAtOrAboveAverageDailyFood(this.calculateAverageDailyFood());
+	// lists th animals at or above the average daily food amount 
+	// to get this we need the cal avg food method to be passed through to figure out the average to then comapre the average  
+
+
+
 
 
 	System.out.println("results have successfully been written to the file");
@@ -498,7 +523,7 @@ class Animal
 
 	//diplsays the path of where the file will be located on the computer so the user can find it
 
-	fileWriter.close();
+	writer.close();
 	// close the file writer to save the file to the computer  
 	// this is important to ensure that the file is properly saved and no errors occur
 
