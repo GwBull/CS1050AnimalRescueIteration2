@@ -79,7 +79,8 @@ public class AnimalRescueProjectIteration2
 		rescue.writeAnimalsToFile(outputFileName);
 	}
 	//run anyalsis uses other methods to display adn write them to a file 
-	// aboce 
+	// uses other methods I worte as helpers to help write this to a file
+	// above is all copied from the instructor provided start code
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
 	// its juest rescure2.txt bbut hardcoded 
