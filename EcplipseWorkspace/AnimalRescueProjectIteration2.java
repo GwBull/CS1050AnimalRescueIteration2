@@ -37,8 +37,22 @@ public class AnimalRescueProjectIteration2
 	determineWeightCategory(rescue1);
 	// call the method to determine the weight category for each animal in the rescue
 	// USER STORY 5
-	displayAnimalAnalysis(rescue1);
-	// call the method to display the animal analysis for each animal in the rescue
+	displayAnimalResults(rescue1);
+	// call the method to display the animal results for the rescue
+	// USER STORY 6
+	calculateweeklyFood(rescue1);
+	//call method ot get total weeklyt food
+	//USER STORY 7
+	calculateAverageDailyFood(rescue1);
+	//call method to get average daily food
+	//USER STORY 8
+	displayAnimalsAtOrAboveAverageDailyFood(rescue1);
+	//call method to display animals at or above average daily food
+	//user story 9
+	writeAnimalsToFile(rescue1);
+	//call method to write animals to file
+	//user story 10
+
 
 
 
@@ -247,6 +261,7 @@ class Animal
 		}
 
 		public void displayAnimalAnalysis()
+		
 		{
 			System.out.println("Animal Name: " + this.name);
 			// displays the name of the animal
