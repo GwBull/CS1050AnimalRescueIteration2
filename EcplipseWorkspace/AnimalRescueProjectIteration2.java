@@ -471,7 +471,7 @@ class Animal
 
 	{
 
-	File outputFile = new File("rescue_output.txt");
+	File outputFile = new File(fileName);
 
 	// constructs a reference to a file called rescue_output.txt
 	// call output file and set it to a new file called rescue_output.txt
