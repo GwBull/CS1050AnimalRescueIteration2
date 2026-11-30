@@ -34,7 +34,20 @@ public class AnimalRescueProjectIteration2
 	rescue1.displayAnimalResults();
 	//call emthod to display the animal results and analysis to the console
 	//user story 6 
-	
+	double totalWeeklyFood = rescue1.calculateTotalWeeklyFood();
+	// call the method to calculate the total weekly food for all animals in the rescue
+	//users tory 7 
+	double avgDailyFood = rescue1.calculateAverageDailyFood();
+	// call the method to calculate the average daily food for all animals in the rescue
+	//user story 8
+	rescue1.displayAnimalsAtOrAboveAverageDailyFood(avgDailyFood);
+	// call the method to display the animals at or above average daily food amount
+	// STORY 9
+	rescue1.writeAnimalsToFile("file.txt");     
+	// STORY 10
+
+	//NEED USER STORYT 4 AND 5
+
 
 
 
