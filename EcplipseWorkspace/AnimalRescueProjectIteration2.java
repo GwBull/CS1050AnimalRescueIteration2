@@ -558,7 +558,10 @@ class Animal
 		//write ot the file animals in array postion using the .get name method to get the name of the animal and then write it to the file
 		//writer.println(animals[i].getName() this writes a line to the file 
 		//that says animal in postion i that start at 1 and increases
+		//this.calculateAverageDailyFood() this gets the average daily food amount for all animals in the rescueu using the method we used
+		// we can use this becasue its in the same class
 		//get there name and then writes it to the file
+		// we need this becauce we looop thoruhg to compare and then decide
 	}
 
 	//uses a fo rloop to write a at or abov eavg 
