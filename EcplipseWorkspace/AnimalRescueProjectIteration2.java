@@ -569,6 +569,8 @@ class Animal
 		// takes the animal name from the array and writes it to the file
 		//using the array position and the .get name method to get the name of the animal
 		// I = 0 and then gets added when looped to change position in the array 
+		// we dont need to pass in the array because its the same class and we use
+		//.getter method
 		writer.println("Species: " + animals[i].getSpecies());
 		// prints the specices 
 		writer.println("Weight: " + animals[i].getWeight());
