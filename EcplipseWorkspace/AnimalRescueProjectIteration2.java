@@ -31,10 +31,10 @@ public class AnimalRescueProjectIteration2
 	// call the setup method to read the animal info from rescue2.txt which is in this porject folder
 	// this will fill our rescue object animal array with animals 
 	// USER STORY 3
-	calculateWeeklyFood(rescue1);
+	animal.calculateWeeklyFood();
 	// call the method to calculate the total weekly food for all animals in the rescue
 	// USER STORY 4
-	determineWeightCategory(rescue1);
+	determineWeightCategory();
 	// call the method to determine the weight category for each animal in the rescue
 	// USER STORY 5
 	displayAnimalResults(rescue1);
