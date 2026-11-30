@@ -506,12 +506,29 @@ class Animal
 	// and .this means this specific instance of the class and we are calling the method within the class
 	writer.println("Total Weekly Food Amount: " + this.calculateTotalWeeklyFood());
 	// displays the total weekly food amount for all animals in the rescue
-	writer.println("Animals at or above average daily food amount:");
-	// displays the animals at or above average daily food amount
-	this.displayAnimalsAtOrAboveAverageDailyFood(this.calculateAverageDailyFood());
-	// lists th animals at or above the average daily food amount 
-	// to get this we need the cal avg food method to be passed through to figure out the average to then comapre the average  
 
+	writer.println("---------------------------------------------------------------");
+
+	//start the for loop to write the animal information to the file
+
+	 for (int i = 0; i < animalCount; i++)
+	{
+		
+		writer.println("Animal Name: " + animals[i].getName());
+		// takes the animal name from the array and writes it to the file
+		//using the array position and the .get name method to get the name of the animal
+		writer.println("Species: " + animals[i].getSpecies());
+		// prints the specices 
+		writer.println("Weight: " + animals[i].getWeight());
+		// prrints the weight
+		writer.println("Daily Food Amount: " + animals[i].getDailyFoodAmount());
+		// prints the daily food amount
+		writer.println("Weekly Food Amount: " + animals[i].calculateWeeklyFood());
+		// prints the weekly food amount
+		writer.println("Weight Category: " + animals[i].determineWeightCategory());
+		// prints the weight category
+		writer.println("---------------------------------------------");
+	}
 
 
 
