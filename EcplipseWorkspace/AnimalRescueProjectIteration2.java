@@ -175,13 +175,6 @@ public class AnimalRescueProjectIteration2
 	
 }
 
-	
-	
-
-// START THE READ FILE METHOD WILL BE IMPLMENTED LATER 
-
-// START THE WRITE FILE METHOD WILL BE IMPLMENTED LATER
-
 
 // end of main 
 	
