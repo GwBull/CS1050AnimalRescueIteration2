@@ -23,8 +23,13 @@ public class AnimalRescueProjectIteration2
 	{
 
 	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
-
+	// create a nmew resuce called secondchnace iwth a max animal count of 3
+	displayProgramInformation();
+	// calls the method to display the program information
 	rescueSetUp("rescue2.txt", rescue1);	
+
+	// call the setup method to read the animal info from rescue2.txt which is in this porject folder
+	// this will fill our rescue object animal array with animals 
 
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
@@ -59,8 +64,6 @@ public class AnimalRescueProjectIteration2
 	 */
 	
 
-	displayProgramInformation();
-	// call the display prgram method to display the program information
 
 	}
 	// end of main code before starting the methods
