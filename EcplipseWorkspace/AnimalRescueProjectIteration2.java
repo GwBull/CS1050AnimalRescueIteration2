@@ -78,11 +78,12 @@ public class AnimalRescueProjectIteration2
 		String outputFileName = rescue.getRescueName().replace(" ", "") + ".txt";
 		rescue.writeAnimalsToFile(outputFileName);
 	}
-	//
+	//run anyalsis uses other methods to display adn write them to a file 
+	// aboce 
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
 	// its juest rescure2.txt bbut hardcoded 
-	// so i could test the methods
+	// so I could test the methods
 
 	/*
 	Animal[] allAnimals = new Animal[4];
@@ -112,9 +113,6 @@ public class AnimalRescueProjectIteration2
 
 	create and hardcode 4 animlas to test the class and the program
 	 */
-	
-
-
 	
 	// end of main code before starting the methods
 	
