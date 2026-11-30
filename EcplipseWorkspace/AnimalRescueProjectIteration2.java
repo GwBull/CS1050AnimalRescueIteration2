@@ -22,35 +22,44 @@ public class AnimalRescueProjectIteration2
 
 	{
 
-	RescueCenter rescue1 = new RescueCenter("Second Chance Rescue", 3);
 	// create a nmew resuce called second chance with a max animal count of 3
 	displayProgramInformation();
 	// calls the method to display the program information
 	//USER STORY 1
-	rescueSetUp("rescue2.txt", rescue1);	
-	// call the setup method to read the animal info from rescue2.txt which is in this porject folder
-	// this will fill our rescue object animal array with animals 
-	// USER STORY 3
-	rescue1.displayAnimalResults();
-	//call emthod to display the animal results and analysis to the console
-	//user story 6 
-	double totalWeeklyFood = rescue1.calculateTotalWeeklyFood();
-	// call the method to calculate the total weekly food for all animals in the rescue
-	//users tory 7 
-	double avgDailyFood = rescue1.calculateAverageDailyFood();
-	// call the method to calculate the average daily food for all animals in the rescue
-	//user story 8
-	rescue1.displayAnimalsAtOrAboveAverageDailyFood(avgDailyFood);
-	// call the method to display the animals at or above average daily food amount
-	// STORY 9
-	rescue1.writeAnimalsToFile("file.txt");     
-	// STORY 10
 
-	//user story 4 and 5 are set to return becasue they ar eneeded by other methods
-	// so they dont print out to the console but return a value that can be used by other methods
+		// ===== TEST 1 =====
+		String fileName = "rescue1.txt";
+		try
+		{
+			RescueCenter rescue = new RescueCenter("Happy Tails Rescue", 5);
+			System.out.println("\nReading file: " + fileName);
+			rescueSetUp(fileName, rescue);
+			rescue.writeAnimalsToFile();
+			System.out.println("\nEnding Analysis for: " + rescue.getRescueName());
+			System.out.println("\n");
+		} catch (FileNotFoundException exception)
+		{
+			System.out.println("Error: Unable to find file " + fileName);
+		}
 
+		displayProgramInformation();
 
+		// ===== TEST 2 =====
+		fileName = "rescue2.txt";
+		try
+		{
+			RescueCenter rescue = new RescueCenter("Second Chance Rescue", 3);
+			System.out.println("\nReading file: " + fileName);
+			rescueSetUp(fileName, rescue);
+			rescue.writeAnimalsToFile();
+			System.out.println("\n");
+		} catch (FileNotFoundException exception)
+		{
+			System.out.println("Error: Unable to find file " + fileName);
+		}
 
+		System.out.println("\nEnd of program");
+	}
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
 
@@ -108,7 +117,7 @@ public class AnimalRescueProjectIteration2
 
 	{
 
-	File inputFile = "rescue2.txt";
+	File inputFile = new File(fileName);
 	// creates a new file object called input file that is the file we will read from to
 	// get the animal information and rescue information
 
@@ -285,7 +294,7 @@ class Animal
 	//start of the rescue class
 	//================= RESCUE CENTER CLASS =================
 	//After independently implementing and testing each RescueCenter
-	s//method, add your completed RescueCenter class below.
+	//method, add your completed RescueCenter class below.
 	class RescueCenter
 	
 	{
