@@ -78,8 +78,11 @@ public class AnimalRescueProjectIteration2
 		String outputFileName = rescue.getRescueName().replace(" ", "") + ".txt";
 		rescue.writeAnimalsToFile(outputFileName);
 	}
+	//
 
 	//BELOW WAS USED TO TEST BEFORE FILE READING WAS IMPLEMENTED
+	// its juest rescure2.txt bbut hardcoded 
+	// so i could test the methods
 
 	/*
 	Animal[] allAnimals = new Animal[4];
